@@ -121,7 +121,7 @@ public class JokenpoGame {
 
         while (!alguemVenceu()) {
             this.numRodadas++;
-            // ALTERADO: Formato do cabeçalho da rodada
+
             System.out.println("Rodada " + this.numRodadas + ":");
 
             for (Player jogador : jogadores) {
